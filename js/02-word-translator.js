@@ -4,20 +4,14 @@
 
 let langCode = prompt("What language would you like to use for your \"Hello World\" translation? Your options are \"es\", \"de\", \"en\", or \"fr\".");
 
-switch (langCode) {
-    case "es":
-        console.log("Hello World translated to Spanish is: Hola mundo");
-        break;
-    case "de":
-        console.log("Hello World translated to German is: Hallo welt");
-        break;
-    case "fr":
-        console.log("Hello World translated to French is: Bonjour le monde");
-        break;
-    // Case en is technically not needed because it would be caught be the default switch. So the program will work as intended without the "en" case. 
-    case "en":
-        console.log("Hello World translated to English is: Hello World"); 
-        break;
-    default:
-        console.log("Hello World translated to English is: Hello World");
+if (langCode === "es") {
+console.log("Hello World translated to Spanish is: Hola mundo");
+} else if (langCode === "de") { 
+    console.log("Hello World translated to German is: Hallo welt");
+} else if (langCode === "fr") {
+    console.log("Hello World translated to French is: Bonjour le monde");
+} else if (langCode === "en") {
+    console.log("Hello World translated to English is: Hello World"); 
+} else {
+    console.log("Hello World translated to English is: Hello World");
 }

@@ -14,3 +14,20 @@ In this part of the assignment you will explore what you’ve learned so far abo
             The flip was tails but you chose heads...you lose!
     7. If the result is tails and the user selects tails, display the following message within an alert:
             The flip was tails and you chose tails...you win! */
+
+let coinFlip = (Math.random());
+let choice = prompt("Select Heads or Tails").toLowerCase();
+
+if (coinFlip < .5){
+        if (choice === "heads") {
+                alert("The flip was heads and you chose heads...you win!");
+        } else {
+                alert("The flip was heads, but you chose tails...you lose!");
+        } 
+} else if (coinFlip > .5) {
+        if (choice === "heads") {
+                alert("The flip was tails, but you chose heads...you lose!");
+        } else {
+                alert("The flip was tails and you chose tails...you win!");
+        }
+}
